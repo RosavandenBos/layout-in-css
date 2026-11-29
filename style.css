@@ -102,8 +102,34 @@ body {
 
 /* BASIC LAYOUT 3 */
 
-/* Hier komt straks de CSS van layout 3 */
 
+#basic-layout-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 5fr 1fr 1fr;
+  grid-template-areas:
+    "main main"
+    "footer footer"
+    "header nav";
+  gap: 0.5rem;
+  min-height: 100vh;
+}
+
+#basic-layout-3 header {
+  grid-area: header;
+}
+
+#basic-layout-3 nav {
+  grid-area: nav;
+}
+
+#basic-layout-3 main {
+  grid-area: main;
+}
+
+#basic-layout-3 footer {
+  grid-area: footer;
+}
 
 /* BASIC LAYOUT 4 */
 
