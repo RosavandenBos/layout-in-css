@@ -29,10 +29,6 @@ a, a:visited {
   color: inherit;
 }
 
-/* =================================
-   ALGEMENE STYLING
-================================= */
-
 * {
   box-sizing: border-box;
 }
@@ -41,8 +37,6 @@ body {
   min-height: 100vh;
   font-family: sans-serif;
 }
-
-/* Je overige bestaande algemene CSS */
 
 
 /* =================================
