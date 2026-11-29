@@ -85,11 +85,11 @@ body {
 }
 
 #basic-layout-2 header {
-  flex: 1;
+  flex: 0.4;
 }
 
 #basic-layout-2 nav {
-  flex: 0.5;
+  flex: 0.15;
 }
 
 #basic-layout-2 main {
@@ -97,7 +97,7 @@ body {
 }
 
 #basic-layout-2 footer {
-  flex: 0.5;
+  flex: 0.3;
 }
 
 /* BASIC LAYOUT 3 */
