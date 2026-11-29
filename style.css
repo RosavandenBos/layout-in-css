@@ -76,8 +76,29 @@ body {
 
 /* BASIC LAYOUT 2 */
 
-/* Hier komt straks de CSS van layout 2 */
 
+#basic-layout-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 100vh;
+}
+
+#basic-layout-2 header {
+  flex: 1;
+}
+
+#basic-layout-2 nav {
+  flex: 0.5;
+}
+
+#basic-layout-2 main {
+  flex-grow: 1;
+}
+
+#basic-layout-2 footer {
+  flex: 0.5;
+}
 
 /* BASIC LAYOUT 3 */
 
