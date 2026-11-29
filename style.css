@@ -100,9 +100,6 @@ body {
   flex: 0.3;
 }
 
-/* BASIC LAYOUT 3 */
-
-
 
 /* BASIC LAYOUT 3 */
 
@@ -137,4 +134,30 @@ body {
 
 /* BASIC LAYOUT 4 */
 
-/* Enzovoort */
+
+#basic-layout-4 {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "main header"
+    "footer nav";
+  gap: 0.5rem;
+  min-height: 100vh;
+}
+
+#basic-layout-4 header {
+  grid-area: header;
+}
+
+#basic-layout-4 nav {
+  grid-area: nav;
+}
+
+#basic-layout-4 main {
+  grid-area: main;
+}
+
+#basic-layout-4 footer {
+  grid-area: footer;
+}
