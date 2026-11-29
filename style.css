@@ -103,6 +103,9 @@ body {
 /* BASIC LAYOUT 3 */
 
 
+
+/* BASIC LAYOUT 3 */
+
 #basic-layout-3 {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -112,7 +115,7 @@ body {
     "footer footer"
     "header nav";
   gap: 0.5rem;
-  min-height: 100vh;
+  height: calc(100vh - 16px);
 }
 
 #basic-layout-3 header {
@@ -130,6 +133,7 @@ body {
 #basic-layout-3 footer {
   grid-area: footer;
 }
+
 
 /* BASIC LAYOUT 4 */
 
