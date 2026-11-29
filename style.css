@@ -109,7 +109,7 @@ body {
 #basic-layout-3 {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  grid-template-rows: 5fr 0.5fr 1fr;
+  grid-template-rows: 5fr 0.7fr 1.1fr;
   grid-template-areas:
     "main main"
     "footer footer"
